@@ -19,7 +19,10 @@ The downloads contain no game data: you need your own copy of the game.
   sound** is gone and the home screen shows the full name and version.
   Windows, macOS, PS3 and PS Vita files (the macOS file added the next
   day; on the Mac it also brings the damage check of the game copy and the
-  stick widescreen setting of v1.4.2 and v1.4.3).
+  stick widescreen setting of v1.4.2 and v1.4.3). Updated files (2026-11-30, same
+  version): the PS Vita's upscaled car movies play
+  ([#14](https://github.com/Buyukcaglar/NFSSE/issues/14)), and F2's lower detail
+  settings work again on Windows.
 - **v1.4.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.3),
   [notes](docs/RELEASE_NOTES_v1.4.3.md)): Windows only - the left stick's
   widescreen hold (also the horn) can be turned off, and choosing Quit in the

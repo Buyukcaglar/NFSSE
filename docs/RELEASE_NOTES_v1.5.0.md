@@ -11,6 +11,25 @@ signed and notarized by Apple, with all the changes below and the Windows
 changes of v1.4.2 and v1.4.3 (see "New on macOS"). `SHA256SUMS.txt` was
 replaced to match; the other files are unchanged.
 
+**Updated again 2026-11-30 (same version, files replaced):**
+
+- **PS Vita: the upscaled car movies play.** The cars' showroom movies and the
+  attract movies closed at once on a black screen; only the movies at
+  start-up played ([#14](https://github.com/Buyukcaglar/NFSSE/issues/14)).
+  The movie player now gets its memory as physically contiguous memory,
+  which the Vita's video decoder needs; before, it came from graphics memory,
+  which is contiguous only until it fills up in pieces. The movie pack is
+  unchanged. New `NFSSE-v1.5.0-PSVita-nodata.vpk` and `README-PSVita.txt`.
+- **Windows: F2's lower detail settings work again.** In a race they showed a
+  broken picture: the view cut off on the right, the rest of the rows taken
+  from the wrong place (reported by a player on Telegram). Fixed, with
+  widescreen too; with Enhanced 3D on, the picture stays at full detail, as it
+  is drawn at the screen's resolution anyway. New
+  `NFSSE-v1.5.0-Windows-x64.zip`. The macOS file gets the same fix with its
+  next build; the consoles have no F2 key.
+- The PS3 and macOS files are unchanged. `SHA256SUMS.txt` was replaced to
+  match. Install the new file over the old one; settings and saves stay.
+
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
 `FRONTEND`, `GAMEDATA` and `SIMDATA` folders. The English files are used.
@@ -85,7 +104,11 @@ v1.4.3 changed on Windows:
 - First gear at the green light: measured on Windows for every way of holding
   the buttons, and on a PlayStation 3 (accelerator held, gear up held).
 - PlayStation 3: Select in a race switched widescreen on, off and on again.
-- PS Vita: the sound fix was confirmed on a PS Vita.
+- PS Vita: the sound fix was confirmed on a PS Vita. The movie fix: the 912x544
+  car movies (512TR, 911, Diablo, NSX) and test files played to the end in the
+  showroom on a PS Vita, all their memory given back each time.
+- F2 detail settings: every setting checked on Windows with Enhanced 3D off and
+  on, widescreen off and on; regression tests pass.
 - macOS: regression tests (attract mode, a race, the 3D picture) pass on the
   Apple silicon and the Intel half (the latter under Rosetta); the application
   started and checked a game copy in both halves. Network play on the Mac was

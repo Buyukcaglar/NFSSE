@@ -28,6 +28,13 @@
   game keeps running in the background. `SHA256SUMS.txt` was replaced to
   match; the other files are unchanged. `recomplauncher.json`: the stick
   setting's help names macOS too.
+- Files replaced (2026-11-30, same version): PS Vita - the upscaled car and
+  attract movies play (#14: the video decoder's memory is now physically
+  contiguous); Windows - F2's lower detail settings in a race showed a broken
+  picture with the port's widescreen buffer, fixed (Enhanced 3D keeps full
+  detail). New Windows zip, PS Vita nodata VPK, `README-PSVita.txt`,
+  `SHA256SUMS.txt`; PS3 and macOS files unchanged (macOS gets the F2 fix with
+  its next build).
 
 ## 1.4.3 — Stick widescreen switch can be turned off, clean Quit (Windows), 2026-11-28
 
