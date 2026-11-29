@@ -9,7 +9,9 @@ Edition for **Windows, macOS, PlayStation 3 and PS Vita**.
 universal application for Apple silicon and Intel Macs (macOS 11 or later),
 signed and notarized by Apple, with all the changes below and the Windows
 changes of v1.4.2 and v1.4.3 (see "New on macOS"). `SHA256SUMS.txt` was
-replaced to match; the other files are unchanged.
+replaced to match; the other files are unchanged. Replaced later that day
+with the F2 fix below (5,940,945 bytes, SHA-256
+`a439c78737c3ac1d66013ec09e4250e3a4fef682c5ea727e433e55d145502262`).
 
 **Updated again 2026-11-30 (same version, files replaced):**
 
@@ -20,14 +22,14 @@ replaced to match; the other files are unchanged.
   which the Vita's video decoder needs; before, it came from graphics memory,
   which is contiguous only until it fills up in pieces. The movie pack is
   unchanged. New `NFSSE-v1.5.0-PSVita-nodata.vpk` and `README-PSVita.txt`.
-- **Windows: F2's lower detail settings work again.** In a race they showed a
+- **Windows and macOS: F2's lower detail settings work again.** In a race they showed a
   broken picture: the view cut off on the right, the rest of the rows taken
   from the wrong place (reported by a player on Telegram). Fixed, with
   widescreen too; with Enhanced 3D on, the picture stays at full detail, as it
   is drawn at the screen's resolution anyway. New
-  `NFSSE-v1.5.0-Windows-x64.zip`. The macOS file gets the same fix with its
-  next build; the consoles have no F2 key.
-- The PS3 and macOS files are unchanged. `SHA256SUMS.txt` was replaced to
+  `NFSSE-v1.5.0-Windows-x64.zip` and `NFSSE-v1.5.0-macOS-universal.zip`; the
+  consoles have no F2 key.
+- The PS3 file is unchanged. `SHA256SUMS.txt` was replaced to
   match. Install the new file over the old one; settings and saves stay.
 
 **The downloads contain no game data. You need your own copy of the game**
@@ -108,7 +110,9 @@ v1.4.3 changed on Windows:
   car movies (512TR, 911, Diablo, NSX) and test files played to the end in the
   showroom on a PS Vita, all their memory given back each time.
 - F2 detail settings: every setting checked on Windows with Enhanced 3D off and
-  on, widescreen off and on; regression tests pass.
+  on, widescreen off and on; regression tests pass. On macOS every setting was
+  checked in a race with widescreen on, Original and Enhanced 3D; regression
+  tests pass on both halves.
 - macOS: regression tests (attract mode, a race, the 3D picture) pass on the
   Apple silicon and the Intel half (the latter under Rosetta); the application
   started and checked a game copy in both halves. Network play on the Mac was

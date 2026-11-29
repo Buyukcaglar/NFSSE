@@ -33,8 +33,9 @@
   contiguous); Windows - F2's lower detail settings in a race showed a broken
   picture with the port's widescreen buffer, fixed (Enhanced 3D keeps full
   detail). New Windows zip, PS Vita nodata VPK, `README-PSVita.txt`,
-  `SHA256SUMS.txt`; PS3 and macOS files unchanged (macOS gets the F2 fix with
-  its next build).
+  `SHA256SUMS.txt`; PS3 file unchanged. The macOS file was replaced the same
+  day with the F2 fix (5,940,945 bytes, SHA-256
+  `a439c78737c3ac1d66013ec09e4250e3a4fef682c5ea727e433e55d145502262`).
 
 ## 1.4.3 — Stick widescreen switch can be turned off, clean Quit (Windows), 2026-11-28
 

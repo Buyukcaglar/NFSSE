@@ -22,7 +22,7 @@ The downloads contain no game data: you need your own copy of the game.
   stick widescreen setting of v1.4.2 and v1.4.3). Updated files (2026-11-30, same
   version): the PS Vita's upscaled car movies play
   ([#14](https://github.com/Buyukcaglar/NFSSE/issues/14)), and F2's lower detail
-  settings work again on Windows.
+  settings work again on Windows and macOS.
 - **v1.4.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.3),
   [notes](docs/RELEASE_NOTES_v1.4.3.md)): Windows only - the left stick's
   widescreen hold (also the horn) can be turned off, and choosing Quit in the
