@@ -1,9 +1,15 @@
 # NFSSE v1.5.0 — network play, first gear at the green light
 
 v1.5.0 is an update of the native ports of The Need for Speed: Special
-Edition for **Windows, PlayStation 3 and PS Vita**. The **macOS** file with
-the same changes follows shortly; until then the macOS version is
-[v1.4.1](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.1).
+Edition for **Windows, macOS, PlayStation 3 and PS Vita**.
+
+**Updated 2026-11-30:** the macOS file was added
+(`NFSSE-v1.5.0-macOS-universal.zip`, 5,940,412 bytes, SHA-256
+`9a7653668ecffa21a63705b00f8a0befbe15c5153e9da51ab6e68a320741d630`): one
+universal application for Apple silicon and Intel Macs (macOS 11 or later),
+signed and notarized by Apple, with all the changes below and the Windows
+changes of v1.4.2 and v1.4.3 (see "New on macOS"). `SHA256SUMS.txt` was
+replaced to match; the other files are unchanged.
 
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
@@ -46,6 +52,24 @@ the same changes follows shortly; until then the macOS version is
   mixed in smaller parts, in step with the system's audio output. The home
   screen (LiveArea) shows the game's full name and version.
 
+## New on macOS
+
+The macOS file is the first since v1.4.1, so it also brings what v1.4.2 and
+v1.4.3 changed on Windows:
+
+- **The game copy is checked for damage** at the first start with a copy
+  (CRC-32 of every file, once; remembered in `gamecopy.chk` in
+  `~/Library/Application Support/NFSSE`). A damaged file is named at the start
+  instead of hanging the game later in a race; such a copy can still be
+  started on your word.
+- **The left stick's widescreen hold can be turned off:** View menu, "Left
+  Stick Held Switches Widescreen" (`stick_widescreen` in `nfsse.ini`, a
+  RecompLauncher setting too). The left stick is the horn as well.
+- **Quit in the game** ends the program from its main thread, in order (as on
+  Windows and the PS Vita).
+- In a **network game** the game keeps running while its window is not in
+  front or is in the Dock: the other players wait for every machine.
+
 ## Console buttons
 
 ![PlayStation 3 button map](images/controls-ps3.svg)
@@ -62,13 +86,18 @@ the same changes follows shortly; until then the macOS version is
   the buttons, and on a PlayStation 3 (accelerator held, gear up held).
 - PlayStation 3: Select in a race switched widescreen on, off and on again.
 - PS Vita: the sound fix was confirmed on a PS Vita.
+- macOS: regression tests (attract mode, a race, the 3D picture) pass on the
+  Apple silicon and the Intel half (the latter under Rosetta); the application
+  started and checked a game copy in both halves. Network play on the Mac was
+  not raced against another machine yet.
 
 ## Installation and controls
 
 As before: see the [v1.0 notes](https://github.com/Buyukcaglar/NFSSE/blob/main/docs/RELEASE_NOTES_v1.0.md)
-and the README file of each download (`README.txt` in the Windows zip,
-`README-PS3.txt`, `README-PSVita.txt`). To update on Windows, unpack the zip
-over the old one; on the consoles, install the new package over the old one.
+and the README file of each download (`README.txt` in the Windows and macOS
+zips, `README-PS3.txt`, `README-PSVita.txt`). To update on Windows, unpack the
+zip over the old one; on the Mac, replace `NFSSE.app` with the new one; on the
+consoles, install the new package over the old one.
 The settings, saves and game files stay.
 
 ## Files
@@ -76,6 +105,7 @@ The settings, saves and game files stay.
 | File | For |
 | --- | --- |
 | `NFSSE-v1.5.0-Windows-x64.zip` | Windows 10 / 11, 64-bit |
+| `NFSSE-v1.5.0-macOS-universal.zip` | macOS 11 or later, Apple silicon and Intel |
 | `NFSSE-v1.5.0-PS3-NFSSE0001-nodata.pkg` | PlayStation 3 with custom firmware or HEN |
 | `NFSSE-v1.5.0-PSVita-nodata.vpk` | PS Vita / PlayStation TV with HENkaku / Enso |
 | `README-PS3.txt`, `README-PSVita.txt` | installation and buttons of the console versions |

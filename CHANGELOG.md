@@ -18,6 +18,16 @@
   and version.
 - Windows, PS3 and PS Vita files; the macOS file follows. The launcher
   installer is no longer attached to releases.
+- macOS file added (2026-11-30): `NFSSE-v1.5.0-macOS-universal.zip`
+  (5,940,412 bytes, SHA-256
+  `9a7653668ecffa21a63705b00f8a0befbe15c5153e9da51ab6e68a320741d630`):
+  universal, signed and notarized, with all of the above and the Windows
+  changes of 1.4.2 and 1.4.3: the game copy checked for damage once
+  (`gamecopy.chk`), View menu "Left Stick Held Switches Widescreen"
+  (`stick_widescreen`), Quit ending the program from its main thread. A network
+  game keeps running in the background. `SHA256SUMS.txt` was replaced to
+  match; the other files are unchanged. `recomplauncher.json`: the stick
+  setting's help names macOS too.
 
 ## 1.4.3 — Stick widescreen switch can be turned off, clean Quit (Windows), 2026-11-28
 

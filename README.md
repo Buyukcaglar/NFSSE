@@ -17,17 +17,18 @@ The downloads contain no game data: you need your own copy of the game.
   **European release** of the game is accepted; on the PS3 the widescreen
   race switch moves to **Select** in a race; on the PS Vita the **crackling
   sound** is gone and the home screen shows the full name and version.
-  Windows, PS3 and PS Vita files; the macOS file follows shortly (until then,
-  use v1.4.1).
+  Windows, macOS, PS3 and PS Vita files (the macOS file added the next
+  day; on the Mac it also brings the damage check of the game copy and the
+  stick widescreen setting of v1.4.2 and v1.4.3).
 - **v1.4.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.3),
   [notes](docs/RELEASE_NOTES_v1.4.3.md)): Windows only - the left stick's
   widescreen hold (also the horn) can be turned off, and choosing Quit in the
   game no longer ends in an error now and then. The release carries the
-  unchanged v1.4.2 PS3 and PS Vita files; for macOS, use v1.4.1.
+  unchanged v1.4.2 PS3 and PS Vita files; for macOS, use v1.5.0.
 - **v1.4.2** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.2),
   [notes](docs/RELEASE_NOTES_v1.4.2.md)): on Windows, wheel forces push the
   right way on mirrored tracks, and damaged files of the game copy are named
-  at the start. Windows, PS3 and PS Vita files; for macOS, use v1.4.1.
+  at the start. Windows, PS3 and PS Vita files; for macOS, use v1.5.0.
 - **v1.4.1** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.1),
   [notes](docs/RELEASE_NOTES_v1.4.1.md)): with km/h on, the replay buttons
   and other race pictures are English again. Windows, macOS, PS3 and PS Vita
@@ -35,16 +36,16 @@ The downloads contain no game data: you need your own copy of the game.
 - **v1.4** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4),
   [notes](docs/RELEASE_NOTES_v1.4.md)): speeds in km/h and distances in km
   (the game's own metric displays), and two widescreen fixes (top corners,
-  sky). Windows, PS3 and PS Vita files; for macOS, use v1.4.1.
+  sky). Windows, PS3 and PS Vita files; for macOS, use v1.5.0.
 - **v1.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.3),
   [notes](docs/RELEASE_NOTES_v1.3.md)): upscaled movies (a `VIDEO` folder next
   to the program replaces the game's 320x200 movies), the PlayStation 3 file
   with the v1.2 changes, and PS Vita fixes (Enhanced 3D speed, Exit). Windows,
-  PS3 and PS Vita files; for macOS, use v1.4.1.
+  PS3 and PS Vita files; for macOS, use v1.5.0.
 - **4K upscaled movies** for Windows and macOS: the
   [NFSSE 4K Upscaled Video Pack](https://www.moddb.com/games/the-need-for-speed/downloads/nfsse-4k-upscaled-video-pack)
   on ModDB (all 26 movies, 2.1 GB). Unzip it next to `NFSSE.exe` (v1.3 or
-  later); the macOS application does not play them yet (v1.4.1 included). For the
+  later); the macOS application does not play them yet (v1.5.0 included). For the
   consoles (v1.3 or later), the same movies re-encoded for their decoders:
   [PS3 1080p pack](https://www.moddb.com/games/the-need-for-speed/downloads/nfsse-ps3-1080p-upscaled-video-pack) (0.9 GB, its `VIDEO` folder to
   `/dev_hdd0/game/NFSSE0001/USRDIR/`) and
@@ -91,7 +92,7 @@ Neither launcher contains or downloads the game: both use your own copy.
   English Windows 95 Special Edition, the CD or a folder with everything from
   it, the one that holds `NFS_WIN.EXE`, `FRONTEND` and `SIMDATA`. The launcher
   starts `NFSSE.exe "<folder>"`. Enhanced 3D, widescreen race, full screen, CRT
-  scanlines, km/h and the left stick's widescreen hold (Windows) are settings on the game's page there; saves, settings
+  scanlines, km/h and the left stick's widescreen hold (Windows; macOS from v1.5.0) are settings on the game's page there; saves, settings
   and the log are in `USER\` beside the program. On the Mac the launcher
   starts `NFSSE.app` with the folder; saves, settings and the log are in
   `~/Library/Application Support/NFSSE`.

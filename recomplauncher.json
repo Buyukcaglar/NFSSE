@@ -188,7 +188,7 @@
     {
       "id": "stick_widescreen",
       "label": "Left stick switches widescreen",
-      "help": "Holding the left stick in for a second switches the widescreen race. The stick is the horn as well. (Windows)",
+      "help": "Holding the left stick in for a second switches the widescreen race. The stick is the horn as well. (Windows and macOS 1.5.0 or later)",
       "choices": [
         {
           "label": "Off",
