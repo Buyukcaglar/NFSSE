@@ -22,6 +22,7 @@ with the F2 fix below (5,940,945 bytes, SHA-256
   which the Vita's video decoder needs; before, it came from graphics memory,
   which is contiguous only until it fills up in pieces. The movie pack is
   unchanged. New `NFSSE-v1.5.0-PSVita-nodata.vpk` and `README-PSVita.txt`.
+  The home screen (LiveArea) also has a new background picture.
 - **Windows and macOS: F2's lower detail settings work again.** In a race they showed a
   broken picture: the view cut off on the right, the rest of the rows taken
   from the wrong place (reported by a player on Telegram). Fixed, with
