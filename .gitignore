@@ -26,3 +26,6 @@ __pycache__/
 *.exp
 *.pdb
 *.stackdump
+
+# the console button maps (drawn, no game material)
+!docs/images/controls-*.jpg

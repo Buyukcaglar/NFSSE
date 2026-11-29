@@ -72,9 +72,9 @@ v1.4.3 changed on Windows:
 
 ## Console buttons
 
-![PlayStation 3 button map](images/controls-ps3.svg)
+![PlayStation 3 button map](images/controls-ps3.jpg)
 
-![PS Vita button map](images/controls-psvita.svg)
+![PS Vita button map](images/controls-psvita.jpg)
 
 ## Tested
 

@@ -63,9 +63,9 @@ The downloads contain no game data: you need your own copy of the game.
 
 ## Console buttons
 
-<p align="center"><img src="docs/images/controls-ps3.svg" alt="PlayStation 3 button map: R2 accelerate, L2 brake, left stick or D-pad steer, R1/L1 gear up/down, Square handbrake, Triangle camera, L3 horn, Start pause, Select widescreen in a race, R3 held Enhanced 3D, L1+R1 held km/h" width="900"></p>
+<p align="center"><img src="docs/images/controls-ps3.jpg" alt="PlayStation 3 button map: R2 accelerate, L2 brake, left stick or D-pad steer, R1/L1 gear up/down, Square handbrake, Triangle camera, L3 horn, Start pause, Select widescreen in a race, R3 held Enhanced 3D, L1+R1 held km/h" width="900"></p>
 
-<p align="center"><img src="docs/images/controls-psvita.svg" alt="PS Vita button map: Cross accelerate, Square brake, Circle handbrake, left stick or D-pad steer, R/L gear up/down, Triangle camera, right stick horn, Start pause, Select+R Enhanced 3D, Select+L widescreen, Select+Triangle km/h" width="900"></p>
+<p align="center"><img src="docs/images/controls-psvita.jpg" alt="PS Vita button map: Cross accelerate, Square brake, Circle handbrake, left stick or D-pad steer, R/L gear up/down, Triangle camera, right stick horn, Start pause, Select+R Enhanced 3D, Select+L widescreen, Select+Triangle km/h" width="900"></p>
 
 Windows and macOS keys, controllers and wheels are in the README file of
 each download.
