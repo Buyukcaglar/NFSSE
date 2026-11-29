@@ -1,11 +1,29 @@
 # Changelog
 
+## 1.5.0 — Network play, first gear at the green light, 2026-11-29
+
+- All platforms: network play. The game's own network races (IPX) run over
+  UDP broadcasts on ports 25310-25313 between Windows, macOS, PS3 and PS Vita
+  on one local network, in any mix (v1.5.0 or later on every machine).
+- All platforms: gear up held or pressed during the countdown, or the
+  accelerator held at the green light, now puts the car in first gear at
+  once; the original game ignored it and left the car in neutral. Later in a
+  race, accelerating in neutral shifts up as well (now also on the keyboard).
+- All platforms: the European release of the Special Edition is accepted
+  (its program is converted to the USA one when loaded). The 1995 DOS discs
+  are recognised and declined.
+- PS3: the widescreen race switch is Select in a race (was L3 held, which is
+  also the horn).
+- PS Vita: crackling sound fixed (#14); the home screen shows the full name
+  and version.
+- Windows, PS3 and PS Vita files; the macOS file follows. The launcher
+  installer is no longer attached to releases.
+
 ## 1.4.3 — Stick widescreen switch can be turned off, clean Quit (Windows), 2026-11-28
 
 - Windows: holding the left stick in (also the horn) switched widescreen,
   and with it the cockpit view was left out (#8). "Left stick held switches
-  widescreen" in the system menu (`stick_widescreen` in `USER
-fsse.ini`,
+  widescreen" in the system menu (`stick_widescreen` in `USER\nfsse.ini`,
   a RecompLauncher setting too) turns that switch off; on by default.
 - Windows: choosing Quit in the game could end in an access violation (#10):
   the program ended from the game's thread while sound and controller still

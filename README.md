@@ -5,10 +5,21 @@ version) for **Windows (64-bit)**, **macOS** (Apple silicon and Intel),
 **PlayStation 3** and **PlayStation Vita**. They are made from the original game
 program by static recompilation and run natively, with no emulator or
 compatibility layer: Enhanced 3D at the display's resolution, a widescreen race,
-a longer draw distance, controllers with analog steering, and force feedback.
+a longer draw distance, controllers with analog steering, force feedback, and
+network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.4.3**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.3),
+- **v1.5.0**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0),
+  [notes](docs/RELEASE_NOTES_v1.5.0.md)): **network play** - the game's own
+  network races between Windows, macOS, PS3 and PS Vita on one local network,
+  in any mix; **first gear at the green light** (gear up or the accelerator
+  held through the countdown no longer leaves the car in neutral); the
+  **European release** of the game is accepted; on the PS3 the widescreen
+  race switch moves to **Select** in a race; on the PS Vita the **crackling
+  sound** is gone and the home screen shows the full name and version.
+  Windows, PS3 and PS Vita files; the macOS file follows shortly (until then,
+  use v1.4.1).
+- **v1.4.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.4.3),
   [notes](docs/RELEASE_NOTES_v1.4.3.md)): Windows only - the left stick's
   widescreen hold (also the horn) can be turned off, and choosing Quit in the
   game no longer ends in an error now and then. The release carries the
@@ -49,6 +60,26 @@ The downloads contain no game data: you need your own copy of the game.
   [notes](docs/RELEASE_NOTES_v1.0.md)): the first native versions, with
   installation and controls.
 
+## Console buttons
+
+<p align="center"><img src="docs/images/controls-ps3.svg" alt="PlayStation 3 button map: R2 accelerate, L2 brake, left stick or D-pad steer, R1/L1 gear up/down, Square handbrake, Triangle camera, L3 horn, Start pause, Select widescreen in a race, R3 held Enhanced 3D, L1+R1 held km/h" width="900"></p>
+
+<p align="center"><img src="docs/images/controls-psvita.svg" alt="PS Vita button map: Cross accelerate, Square brake, Circle handbrake, left stick or D-pad steer, R/L gear up/down, Triangle camera, right stick horn, Start pause, Select+R Enhanced 3D, Select+L widescreen, Select+Triangle km/h" width="900"></p>
+
+Windows and macOS keys, controllers and wheels are in the README file of
+each download.
+
+## Network play
+
+New in v1.5.0. In the game choose Game Mode, Network, type your name, then
+Select game: one player makes a "New game", the others pick it from the list,
+and its maker starts the race from Control Central. All machines must be on
+the same local network and run v1.5.0 or later (there is no internet play);
+they find each other by UDP broadcasts on ports 25310-25313. Every machine
+computes the whole race from all the players' inputs, so Windows, macOS, PS3
+and PS Vita can race each other in any mix. On Windows, allow `NFSSE.exe` on
+private networks when Windows asks.
+
 ## Play through a launcher
 
 The Windows version can be installed and started by two launchers, the macOS
@@ -65,15 +96,17 @@ Neither launcher contains or downloads the game: both use your own copy.
   starts `NFSSE.app` with the folder; saves, settings and the log are in
   `~/Library/Application Support/NFSSE`.
 - **[sp00nznet's recomp-launcher](https://github.com/sp00nznet/recomp-launcher)**:
-  an installer can be built from the `launcher/` folder of this repository.
-  Until one is on a release, the same setup runs by hand from a copy of this
-  repository: `powershell -ExecutionPolicy Bypass -File launcher\setup.ps1 -Game "<folder>"`.
+  it reads the `launcher/` folder of this repository. The same setup also runs
+  by hand from a copy of this repository:
+  `powershell -ExecutionPolicy Bypass -File launcher\setup.ps1 -Game "<folder>"`.
   It downloads the newest Windows release into `play\` and writes
   `The Need for Speed SE (recomp).cmd`, which starts the program with your
   game folder.
 
 sp00nznet's launcher is Windows only. The PS3 and PS Vita versions are not
 part of either launcher.
+
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="40"></picture></a> <a href="https://recompstore.com/dev/buyukcaglar"><img alt="Verified developer on RecompStore" src="https://recompstore.com/assets/press/verified-dark.svg" height="40"></a> <a href="https://playported.com/ports/2596-road-track-presents-the-need-for-speed-special-edition/"><img alt="Listed on PlayPorted" src="https://playported.com/badge.svg" height="40"></a>
 
 ## Earlier: the compatibility patch kit (v0.2.2)
 
@@ -143,5 +176,3 @@ Start with [Building](docs/BUILDING.md) for development, [Technical notes](docs/
 The [language edition guide](docs/LANGUAGE_EDITION.md) documents the optional features and command-line installation. The user accepted the local three-language checks and subsequently confirmed the Japanese Graphics crash resolved on 2026-10-06. Native selection, Windows resource conversion and packaged installer/preservation checks pass. Original Japanese name/exit dialogs and race announcements remain English. The kit contains no original game executable, artwork, recordings or icon; game resources come from the user's media.
 
 The new code and documentation are MIT-licensed. The original game remains subject to its original ownership and licensing. This is an independent preservation project, unaffiliated with Electronic Arts.
-
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="40"></picture></a> <a href="https://recompstore.com/dev/buyukcaglar"><img alt="Verified developer on RecompStore" src="https://recompstore.com/assets/press/verified-dark.svg" height="40"></a> <a href="https://playported.com/ports/2596-road-track-presents-the-need-for-speed-special-edition/"><img alt="Listed on PlayPorted" src="https://playported.com/badge.svg" height="40"></a>

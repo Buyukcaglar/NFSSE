@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a23"/><stop offset="1" stop-color="#07090d"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.52" r="0.5"><stop offset="0" stop-color="#e8173c" stop-opacity="0.22"/><stop offset="1" stop-color="#e8173c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a18"/><stop offset="1" stop-color="#e8173c"/></linearGradient>
+  <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414c"/><stop offset="0.55" stop-color="#22272f"/><stop offset="1" stop-color="#14181d"/></linearGradient>
+  <linearGradient id="shoulder" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a525e"/><stop offset="1" stop-color="#262b33"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2533"/><stop offset="0.5" stop-color="#0b0f16"/><stop offset="1" stop-color="#161d29"/></linearGradient>
+  <radialGradient id="stick" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#4b5360"/><stop offset="1" stop-color="#15191e"/></radialGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.6"/></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="1280" height="760" rx="28" fill="url(#bg)"/>
+<rect x="1" y="1" width="1278" height="758" rx="27" fill="none" stroke="#2a313c" stroke-width="2"/>
+<ellipse cx="640.0" cy="390" rx="520" ry="300" fill="url(#glow)"/>
+<rect x="56" y="44" width="6" height="58" rx="3" fill="url(#acc)"/>
+<text x="80" y="76" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#eef2f7" letter-spacing="1">PLAYSTATION 3</text>
+<text x="80" y="102" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8d99a8">The Need for Speed: Special Edition · button map · v1.5.0</text>
+<rect x="1155" y="58" width="69" height="28" rx="14" fill="none" stroke="#7cc4ff" stroke-width="1.5"/>
+<text x="1189.5" y="77" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#7cc4ff" letter-spacing="1.5">MENUS</text>
+<rect x="1087" y="58" width="58" height="28" rx="14" fill="url(#acc)" stroke="none" stroke-width="1.5"/>
+<text x="1116.0" y="77" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" letter-spacing="1.5">RACE</text>
+<g transform="translate(640.0 388)">
+<rect x="-240" y="-150" width="115" height="24" rx="11" fill="url(#shoulder)" stroke="#59616d" stroke-width="1.2"/>
+<rect x="-245" y="-128" width="125" height="22" rx="10" fill="url(#shoulder)" stroke="#59616d" stroke-width="1.2"/>
+<rect x="125" y="-150" width="115" height="24" rx="11" fill="url(#shoulder)" stroke="#59616d" stroke-width="1.2"/>
+<rect x="120" y="-128" width="125" height="22" rx="10" fill="url(#shoulder)" stroke="#59616d" stroke-width="1.2"/>
+<path d="M-150,-112 L150,-112 C215,-112 255,-92 270,-40 C290,30 310,120 300,165 C292,205 240,215 215,185 C185,150 160,95 120,85 L-120,85 C-160,95 -185,150 -215,185 C-240,215 -292,205 -300,165 C-310,120 -290,30 -270,-40 C-255,-92 -215,-112 -150,-112 Z" fill="url(#body)" stroke="#4d5561" stroke-width="2" filter="url(#shadow)"/>
+<path d="M-150,-104 L150,-104 C205,-104 240,-88 254,-50" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+<path d="M-186.0,-64 h22 v23.0 h23.0 v22 h-23.0 v23.0 h-22 v-23.0 h-23.0 v-22 h23.0 Z" fill="#111419" stroke="#4a525d" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M-175,-58 l5,7 h-10 Z" fill="#6b7480" transform="rotate(0 -175 -53)"/>
+<path d="M-152,-35 l5,7 h-10 Z" fill="#6b7480" transform="rotate(90 -152 -30)"/>
+<path d="M-175,-12 l5,7 h-10 Z" fill="#6b7480" transform="rotate(180 -175 -7)"/>
+<path d="M-198,-35 l5,7 h-10 Z" fill="#6b7480" transform="rotate(270 -198 -30)"/>
+<circle cx="175" cy="-68" r="17" fill="#101318" stroke="#4a525d" stroke-width="1.5"/>
+<path d="M175,-81.83375000000001 L188.175,-58.7775 L161.825,-58.7775 Z" fill="none" stroke="#3ddc97" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="213" cy="-30" r="17" fill="#101318" stroke="#4a525d" stroke-width="1.5"/>
+<circle cx="213" cy="-30" r="11.857500000000002" fill="none" stroke="#ff5468" stroke-width="2.4"/>
+<circle cx="175" cy="8" r="17" fill="#101318" stroke="#4a525d" stroke-width="1.5"/>
+<path d="M164.46,-2.540000000000001 L185.54,18.54 M185.54,-2.540000000000001 L164.46,18.54" stroke="#69a7ff" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="137" cy="-30" r="17" fill="#101318" stroke="#4a525d" stroke-width="1.5"/>
+<rect x="126.46" y="-40.54" width="21.080000000000002" height="21.080000000000002" fill="none" stroke="#f58bd0" stroke-width="2.4" rx="1.5"/>
+<circle cx="-85" cy="48" r="36" fill="#0c0f13"/>
+<circle cx="-85" cy="48" r="30" fill="url(#stick)" stroke="#59616d" stroke-width="1.2"/>
+<circle cx="-85" cy="48" r="18.6" fill="none" stroke="#5a626e" stroke-opacity="0.6" stroke-width="1"/>
+<circle cx="85" cy="48" r="36" fill="#0c0f13"/>
+<circle cx="85" cy="48" r="30" fill="url(#stick)" stroke="#59616d" stroke-width="1.2"/>
+<circle cx="85" cy="48" r="18.6" fill="none" stroke="#5a626e" stroke-opacity="0.6" stroke-width="1"/>
+<rect x="-62" y="-36" width="30" height="12" rx="6" fill="#101318" stroke="#4a525d"/>
+<path d="M34,-38 l24,8 l-24,8 Z" fill="#101318" stroke="#4a525d" stroke-linejoin="round"/>
+<circle cx="0" cy="6" r="15" fill="#101318" stroke="#4a525d" stroke-width="1.5"/>
+<text x="0" y="11" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#8d99a8">PS</text>
+<rect x="-27" y="-92" width="9" height="4" rx="2" fill="#e8173c"/>
+<rect x="-12" y="-92" width="9" height="4" rx="2" fill="#39404a"/>
+<rect x="3" y="-92" width="9" height="4" rx="2" fill="#39404a"/>
+<rect x="18" y="-92" width="9" height="4" rx="2" fill="#39404a"/>
+</g>
+<path d="M372,150 L394,150 L458.0,248" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="458.0" cy="248" r="4.5" fill="#fff"/><circle cx="458.0" cy="248" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="105.2" y="156" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Brake (analog)</text>
+<rect x="56" y="133" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="74.6" y="156" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">L2</text>
+<path d="M372,222 L394,222 L458.0,271" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="458.0" cy="271" r="4.5" fill="#fff"/><circle cx="458.0" cy="271" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="105.2" y="228" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Gear down</text>
+<rect x="56" y="205" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="74.6" y="228" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">L1</text>
+<path d="M372,294 L394,294 L465.0,358" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="465.0" cy="358" r="4.5" fill="#fff"/><circle cx="465.0" cy="358" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="134.0" y="292" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Steer</text>
+<text x="134.0" y="311" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Move</text>
+<rect x="56" y="277" width="66.0" height="34" rx="9" fill="url(#acc)"/><text x="89.0" y="300" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">D-PAD</text>
+<path d="M372,366 L394,366 L593.0,358" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="593.0" cy="358" r="4.5" fill="#fff"/><circle cx="593.0" cy="358" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="143.6" y="364" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Widescreen race on / off</text>
+<text x="143.6" y="383" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Tab</text>
+<rect x="56" y="349" width="75.6" height="34" rx="9" fill="url(#acc)"/><text x="93.8" y="372" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">SELECT</text>
+<path d="M372,438 L394,438 L555.0,436" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="555.0" cy="436" r="4.5" fill="#fff"/><circle cx="555.0" cy="436" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="153.2" y="436" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Analog steering</text>
+<text x="153.2" y="455" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Move</text>
+<rect x="56" y="421" width="85.2" height="34" rx="9" fill="url(#acc)"/><text x="98.6" y="444" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">L-STICK</text>
+<path d="M372,510 L394,510 L570.0,450" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="570.0" cy="450" r="4.5" fill="#fff"/><circle cx="570.0" cy="450" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="105.2" y="516" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Horn (press the left stick)</text>
+<rect x="56" y="493" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="74.6" y="516" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">L3</text>
+<path d="M372,582 L394,582 L640.0,394" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="640.0" cy="394" r="4.5" fill="#fff"/><circle cx="640.0" cy="394" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="105.2" y="588" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Quit to the XMB</text>
+<rect x="56" y="565" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="74.6" y="588" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">PS</text>
+<path d="M894,150 L872,150 L822.0,248" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="822.0" cy="248" r="4.5" fill="#fff"/><circle cx="822.0" cy="248" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="957.2" y="156" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Accelerate (analog)</text>
+<rect x="908" y="133" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="926.6" y="156" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">R2</text>
+<path d="M894,214 L872,214 L822.0,271" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="822.0" cy="271" r="4.5" fill="#fff"/><circle cx="822.0" cy="271" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="957.2" y="220" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Gear up</text>
+<rect x="908" y="197" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="926.6" y="220" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">R1</text>
+<path d="M894,278 L872,278 L815.0,320" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="815.0" cy="320" r="4.5" fill="#fff"/><circle cx="815.0" cy="320" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="954" y="284" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Camera view</text>
+<rect x="908" y="261" width="34" height="34" rx="17" fill="#0f1319" stroke="#3ddc97" stroke-opacity="0.65" stroke-width="1.5"/><path d="M925.0,262.25 L940.0,288.5 L910.0,288.5 Z" fill="none" stroke="#3ddc97" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M894,342 L872,342 L853.0,358" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="853.0" cy="358" r="4.5" fill="#fff"/><circle cx="853.0" cy="358" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="954" y="340" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Pause</text>
+<text x="954" y="359" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Back</text>
+<rect x="908" y="325" width="34" height="34" rx="17" fill="#0f1319" stroke="#ff5468" stroke-opacity="0.65" stroke-width="1.5"/><circle cx="925.0" cy="342" r="13.5" fill="none" stroke="#ff5468" stroke-width="2.4"/>
+<path d="M894,406 L872,406 L815.0,396" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="815.0" cy="396" r="4.5" fill="#fff"/><circle cx="815.0" cy="396" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="954" y="412" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Select</text>
+<rect x="908" y="389" width="34" height="34" rx="17" fill="#0f1319" stroke="#69a7ff" stroke-opacity="0.65" stroke-width="1.5"/><path d="M913.0,394.0 L937.0,418.0 M937.0,394.0 L913.0,418.0" stroke="#69a7ff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M894,470 L872,470 L777.0,358" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="777.0" cy="358" r="4.5" fill="#fff"/><circle cx="777.0" cy="358" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="954" y="476" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Handbrake</text>
+<rect x="908" y="453" width="34" height="34" rx="17" fill="#0f1319" stroke="#f58bd0" stroke-opacity="0.65" stroke-width="1.5"/><rect x="913.0" y="458.0" width="24.0" height="24.0" fill="none" stroke="#f58bd0" stroke-width="2.4" rx="1.5"/>
+<path d="M894,534 L872,534 L686.0,358" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="686.0" cy="358" r="4.5" fill="#fff"/><circle cx="686.0" cy="358" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="986.0" y="532" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Pause / continue</text>
+<text x="986.0" y="551" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#7cc4ff">Select · skip the intro</text>
+<rect x="908" y="517" width="66.0" height="34" rx="9" fill="url(#acc)"/><text x="941.0" y="540" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">START</text>
+<path d="M894,598 L872,598 L725.0,436" fill="none" stroke="url(#acc)" stroke-opacity="0.75" stroke-width="1.6"/><circle cx="725.0" cy="436" r="4.5" fill="#fff"/><circle cx="725.0" cy="436" r="9" fill="none" stroke="#ff7a18" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="957.2" y="604" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#eef2f7">Hold ½ s: Enhanced 3D on / off</text>
+<rect x="908" y="581" width="37.2" height="34" rx="9" fill="url(#acc)"/><text x="926.6" y="604" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#fff">R3</text>
+<text x="640.0" y="678" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#8d99a8" letter-spacing="3">COMBINATIONS AND HOLDS</text>
+<rect x="239.39999999999998" y="682" width="363.2" height="40" rx="20" fill="#10151c" stroke="#2f3744" stroke-width="1.5"/>
+<rect x="243.39999999999998" y="686" width="164.8" height="32" rx="16" fill="url(#acc)"/>
+<text x="325.79999999999995" y="707" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#fff">L1 + R1  hold 1 s</text>
+<text x="418.2" y="707" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#eef2f7">Speeds in km/h or mph</text>
+<rect x="618.5999999999999" y="682" width="422.0" height="40" rx="20" fill="#10151c" stroke="#2f3744" stroke-width="1.5"/>
+<rect x="622.5999999999999" y="686" width="248.8" height="32" rx="16" fill="url(#acc)"/>
+<text x="746.9999999999999" y="707" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#fff">R2 or R1 at the green light</text>
+<text x="881.3999999999999" y="707" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#eef2f7">First gear at once</text>
+</svg>
