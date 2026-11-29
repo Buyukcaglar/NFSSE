@@ -30,7 +30,7 @@
   setting's help names macOS too.
 - Files replaced (2026-11-30, same version): PS Vita - the upscaled car and
   attract movies play (#14: the video decoder's memory is now physically
-  contiguous); Windows - F2's lower detail settings in a race showed a broken
+  contiguous; new LiveArea background); Windows - F2's lower detail settings in a race showed a broken
   picture with the port's widescreen buffer, fixed (Enhanced 3D keeps full
   detail). New Windows zip, PS Vita nodata VPK, `README-PSVita.txt`,
   `SHA256SUMS.txt`; PS3 and macOS files unchanged (macOS gets the F2 fix with
