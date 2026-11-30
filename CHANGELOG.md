@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.1 — Enhanced 3D shadow fix, 2026-11-30
+
+- All platforms, Enhanced 3D: a car right behind the player's no longer casts
+  a huge shadow from the middle of the screen to the top-left corner (#15).
+  Part of such a shadow lies behind the camera; the game marks those corners
+  and its own renderer leaves the shadow out (its size test overflows), while
+  Enhanced 3D drew the marked corner billions of pixels away. Enhanced 3D now
+  applies the game's own test and leaves out the same shadows. Original 3D is
+  unchanged.
+- Windows, PS3 and PS Vita files; the macOS file follows.
+
 ## 1.5.0 — Network play, first gear at the green light, 2026-11-29
 
 - All platforms: network play. The game's own network races (IPX) run over

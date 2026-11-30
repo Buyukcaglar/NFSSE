@@ -9,7 +9,12 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.5.0**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0),
+- **v1.5.1**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.1),
+  [notes](docs/RELEASE_NOTES_v1.5.1.md)): with **Enhanced 3D**, a car right
+  behind yours no longer casts a **huge shadow** to the top-left corner of the
+  screen ([#15](https://github.com/Buyukcaglar/NFSSE/issues/15)). Windows, PS3
+  and PS Vita files; the macOS file follows.
+- **v1.5.0** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0),
   [notes](docs/RELEASE_NOTES_v1.5.0.md)): **network play** - the game's own
   network races between Windows, macOS, PS3 and PS Vita on one local network,
   in any mix; **first gear at the green light** (gear up or the accelerator
