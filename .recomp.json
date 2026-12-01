@@ -57,5 +57,5 @@
     "force-feedback",
     "static-recompilation"
   ],
-  "notes": "v1.5.1 is the latest release (Windows, PS3, PS Vita; macOS on v1.5.0). Network play between all ports on a local network, Enhanced 3D at the display's resolution, widescreen race, longer draw distance, km/h, controllers with analog steering and force feedback. The sha1 is of the English NFS_WIN.EXE that the releases name."
+  "notes": "v1.5.2 is the latest release (Windows, PS3, PS Vita; macOS on v1.5.0). Network play between all ports on a local network, Enhanced 3D at the display's resolution, widescreen race, longer draw distance, km/h, controllers with analog steering and force feedback. The sha1 is of the English NFS_WIN.EXE that the releases name."
 }

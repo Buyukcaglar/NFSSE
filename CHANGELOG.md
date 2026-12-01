@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.2 — Full detail ahead, 2026-12-01
+
+- All platforms: the track pieces in front of the car are drawn in full
+  detail ten pieces ahead instead of three, so walls, cliffs and Rusty
+  Springs' rock arch no longer build up as the car approaches. Past them the
+  game's own far drawing stays (the game paints without a depth buffer; full
+  detail all the way showed roads through hills).
+- All platforms: far road pieces less than a pixel high are drawn; the ground
+  colour no longer shows through the far road as thin stripes.
+- Windows, macOS, PS Vita: silent while the game is paused; the last fraction
+  of a second of sound repeated before.
+- PS Vita: full name under the icon; the card shows "Need for Speed" in full
+  and the photo behind the Start button.
+- Windows, PS3 and PS Vita files; the macOS file follows.
+
 ## 1.5.1 — Enhanced 3D shadow fix, 2026-11-30
 
 - All platforms, Enhanced 3D: a car right behind the player's no longer casts
