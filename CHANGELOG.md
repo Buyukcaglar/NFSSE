@@ -9,11 +9,12 @@
   detail all the way showed roads through hills).
 - All platforms: far road pieces less than a pixel high are drawn; the ground
   colour no longer shows through the far road as thin stripes.
-- Windows, macOS, PS Vita: silent while the game is paused; the last fraction
-  of a second of sound repeated before.
+- Windows, PS Vita: silent while the game is paused; the last fraction of a
+  second of sound repeated before (macOS was already silent).
 - PS Vita: full name under the icon; the card shows "Need for Speed" in full
   and the photo behind the Start button.
-- Windows, PS3 and PS Vita files; the macOS file follows.
+- Windows, PS3 and PS Vita files; the macOS file added later that day (it
+  also carries the 1.5.1 fix; no separate macOS 1.5.1).
 
 ## 1.5.1 — Enhanced 3D shadow fix, 2026-11-30
 

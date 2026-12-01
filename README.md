@@ -13,13 +13,13 @@ The downloads contain no game data: you need your own copy of the game.
   [notes](docs/RELEASE_NOTES_v1.5.2.md)): **full detail ahead** - walls,
   cliffs and Rusty Springs' rock arch no longer build up as you drive towards
   them; **gaps in the far road** closed; **silence while paused**; on the PS
-  Vita the full name under the icon and on the card. Windows, PS3 and PS Vita
-  files; the macOS file follows.
+  Vita the full name under the icon and on the card. Windows, macOS, PS3 and
+  PS Vita files (the macOS file added later that day).
 - **v1.5.1** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.1),
   [notes](docs/RELEASE_NOTES_v1.5.1.md)): with **Enhanced 3D**, a car right
   behind yours no longer casts a **huge shadow** to the top-left corner of the
   screen ([#15](https://github.com/Buyukcaglar/NFSSE/issues/15)). Windows, PS3
-  and PS Vita files; the macOS file follows.
+  and PS Vita files; for macOS, use v1.5.2.
 - **v1.5.0** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.0),
   [notes](docs/RELEASE_NOTES_v1.5.0.md)): **network play** - the game's own
   network races between Windows, macOS, PS3 and PS Vita on one local network,
