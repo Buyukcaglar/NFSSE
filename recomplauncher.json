@@ -207,6 +207,52 @@
         "stick_widescreen": "1"
       },
       "group": "Game"
+    },
+    {
+      "id": "unlock_all",
+      "label": "Open all tracks, modes and cars",
+      "help": "Opens the mirrored and rally tracks, Lost Vegas, Lunar Springs and the Warrior while it is on; your saved progress is not changed. (Windows 1.6.0 or later)",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "unlock_all": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "unlock_all": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "unlock_all": "0"
+      },
+      "group": "Game"
+    },
+    {
+      "id": "arcade_mode",
+      "label": "Arcade Mode (faster races)",
+      "help": "Every race runs 12.5 % faster, as in the PlayStation's Arcade Mode. Not in network play. (Windows 1.6.0 or later)",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "arcade_mode": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "arcade_mode": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "arcade_mode": "0"
+      },
+      "group": "Game"
     }
   ],
   "actions": [

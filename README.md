@@ -9,7 +9,14 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.5.2**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.2),
+- **v1.6.0**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.0),
+  [notes](docs/RELEASE_NOTES_v1.6.0.md)): **PlayStation extras** - open all
+  tracks, modes and cars; **Lunar Springs**, Rusty Springs on the Moon;
+  **Arcade Mode**, races 12.5 % faster; the PlayStation's own movies from your
+  disc ([#13](https://github.com/Buyukcaglar/NFSSE/issues/13)). On the PS3,
+  Enhanced 3D shows about 45 pictures a second instead of 33. Windows, PS3 and
+  PS Vita files; the macOS file follows (for macOS, use v1.5.2 until then).
+- **v1.5.2** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.2),
   [notes](docs/RELEASE_NOTES_v1.5.2.md)): **full detail ahead** - walls,
   cliffs and Rusty Springs' rock arch no longer build up as you drive towards
   them; **gaps in the far road** closed; **silence while paused**; on the PS
@@ -81,6 +88,10 @@ The downloads contain no game data: you need your own copy of the game.
 
 <p align="center"><img src="docs/images/controls-psvita.jpg" alt="PS Vita button map: Cross accelerate, Square brake, Circle handbrake, left stick or D-pad steer, R/L gear up/down, Triangle camera, right stick horn, Start pause, Select+R Enhanced 3D, Select+L widescreen, Select+Triangle km/h" width="900"></p>
 
+Since v1.6.0, the PlayStation extras: on the PS3 hold L1 + R1 and press
+Square (open all tracks, modes and cars) or Circle (Arcade Mode); on the PS
+Vita, Select + Square or Select + Circle.
+
 Windows and macOS keys, controllers and wheels are in the README file of
 each download.
 
@@ -106,7 +117,8 @@ Neither launcher contains or downloads the game: both use your own copy.
   English Windows 95 Special Edition, the CD or a folder with everything from
   it, the one that holds `NFS_WIN.EXE`, `FRONTEND` and `SIMDATA`. The launcher
   starts `NFSSE.exe "<folder>"`. Enhanced 3D, widescreen race, full screen, CRT
-  scanlines, km/h and the left stick's widescreen hold (Windows; macOS from v1.5.0) are settings on the game's page there; saves, settings
+  scanlines, km/h and the left stick's widescreen hold (Windows; macOS from v1.5.0), open all tracks, modes and cars
+  and Arcade Mode (Windows from v1.6.0) are settings on the game's page there; saves, settings
   and the log are in `USER\` beside the program. On the Mac the launcher
   starts `NFSSE.app` with the folder; saves, settings and the log are in
   `~/Library/Application Support/NFSSE`.

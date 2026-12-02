@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.6.0 — PlayStation extras, 2026-12-02
+
+- All platforms: the PlayStation version's extras (#13). "Open all tracks,
+  modes and cars" opens the mirrored and rally versions of every track, Lost
+  Vegas and the Warrior without changing the saved progress; Lunar Springs is
+  Rusty Springs on the Moon, with pink lights along its road edges (also the
+  code LUNAR on Windows); Arcade Mode runs every race 12.5 % faster; the
+  PlayStation's own credits and replay movies play when made from the
+  player's disc. Windows: the system menu and two RecompLauncher settings;
+  PS3: L1 + R1, then Square / Circle; PS Vita: Select + Square / Circle.
+- PS3, Enhanced 3D: pictures between the game's own again, about 45 a second
+  instead of 33. An in-between picture may now hold the game's next step up by
+  a few milliseconds; before, there was never time for one.
+- Windows: movies with B-frames (ffmpeg's default) no longer stop on their
+  last picture or run two frames behind the sound.
+- Windows, PS3 and PS Vita files; the macOS file follows.
+
 ## 1.5.2 — Full detail ahead, 2026-12-01
 
 - All platforms: the track pieces in front of the car are drawn in full
