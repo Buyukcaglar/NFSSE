@@ -14,8 +14,8 @@ The downloads contain no game data: you need your own copy of the game.
   tracks, modes and cars; **Lunar Springs**, Rusty Springs on the Moon;
   **Arcade Mode**, races 12.5 % faster; the PlayStation's own movies from your
   disc ([#13](https://github.com/Buyukcaglar/NFSSE/issues/13)). On the PS3,
-  Enhanced 3D shows about 45 pictures a second instead of 33. Windows, PS3 and
-  PS Vita files; the macOS file follows (for macOS, use v1.5.2 until then).
+  Enhanced 3D shows about 45 pictures a second instead of 33. Windows, macOS, PS3 and
+  PS Vita files (the macOS file added later that day).
 - **v1.5.2** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.5.2),
   [notes](docs/RELEASE_NOTES_v1.5.2.md)): **full detail ahead** - walls,
   cliffs and Rusty Springs' rock arch no longer build up as you drive towards

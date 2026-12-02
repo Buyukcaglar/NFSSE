@@ -15,7 +15,9 @@
   a few milliseconds; before, there was never time for one.
 - Windows: movies with B-frames (ffmpeg's default) no longer stop on their
   last picture or run two frames behind the sound.
-- Windows, PS3 and PS Vita files; the macOS file follows.
+- Windows, PS3 and PS Vita files; the macOS file added later that day (open
+  all, Lunar Springs and Arcade Mode in its Game menu; the PlayStation's movies
+  not yet, as the Mac has no MP4 player yet).
 
 ## 1.5.2 — Full detail ahead, 2026-12-01
 

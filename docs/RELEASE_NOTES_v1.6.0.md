@@ -1,9 +1,18 @@
 # NFSSE v1.6.0 — PlayStation extras
 
 v1.6.0 updates the native ports of The Need for Speed: Special Edition for
-**Windows, PlayStation 3 and PS Vita**; the macOS file follows. Everything else
+**Windows, macOS, PlayStation 3 and PS Vita**. Everything else
 is as in [v1.5.2](RELEASE_NOTES_v1.5.2.md), and network play works between
 v1.5.0 and later.
+
+**Updated 2026-12-02:** the macOS file was added
+(`NFSSE-v1.6.0-macOS-universal.zip`, 5,955,777 bytes, SHA-256
+`761fd3db4e32db22d8131ea2f40574d1f5ed455a4bac1827cb5d3c5f5331b333`): one
+universal application for Apple silicon and Intel Macs (macOS 11 or later),
+signed and notarized by Apple. It has open all, Lunar Springs and Arcade Mode
+(Game menu); the PlayStation's own movies are not yet in the macOS version,
+which has no player for MP4 movies yet. `SHA256SUMS.txt` was replaced to
+match; the other files are unchanged.
 
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
@@ -21,8 +30,8 @@ taken from the PlayStation disc.
   Rusty Springs is the PlayStation's Oasis Springs.
 - **Lunar Springs:** Rusty Springs on the Moon, as on the PlayStation, with
   pink lights along its road edges. In Control Central it comes after the
-  rally version of Rusty Springs, once rally is open (on Windows, typing LUNAR
-  in Control Central opens it as well). Not in the tournament or in network
+  rally version of Rusty Springs, once rally is open (on Windows and macOS, typing
+  LUNAR in Control Central opens it as well). Not in the tournament or in network
   play.
 - **Arcade Mode:** every race runs 12.5 % faster, as in the PlayStation's
   Arcade Mode (the code TURBO is faster still). Not in network play.
@@ -30,13 +39,14 @@ taken from the PlayStation disc.
   `ZREPLAY1.mp4` or `ZREPLAY2.mp4` in the `VIDEO` folder, the credits start
   with the PlayStation's credits movie, and every second demo the game shows
   when left alone is one of its replay movies. They are not in the download:
-  make them from your own PlayStation disc (see the README).
+  make them from your own PlayStation disc (see the README). Not yet on macOS.
 
 Where to switch them:
 
 | | Open all | Arcade Mode |
 |---|---|---|
 | Windows | window's system menu (Alt+Space) | window's system menu |
+| macOS | Game menu | Game menu |
 | PS3 | hold L1 + R1, press Square | hold L1 + R1, press Circle |
 | PS Vita | Select + Square | Select + Circle |
 
@@ -58,6 +68,9 @@ switch. In RecompLauncher both are settings on the game's page (Windows).
 
 - `NFSSE-v1.6.0-Windows-x64.zip`: `NFSSE.exe`, `README.txt`, `LICENSE.txt`,
   `recomplauncher.json`. Replace the old `NFSSE.exe`; settings and saves stay.
+- `NFSSE-v1.6.0-macOS-universal.zip`: `NFSSE.app`, `README.txt`,
+  `LICENSE.txt`, `recomplauncher.json`. Replace the old `NFSSE.app`; settings
+  and saves stay (in `~/Library/Application Support/NFSSE`).
 - `NFSSE-v1.6.0-PS3-NFSSE0001-nodata.pkg` and `README-PS3.txt`: install over
   the old version; the game files and settings stay.
 - `NFSSE-v1.6.0-PSVita-nodata.vpk` and `README-PSVita.txt`: install over the
