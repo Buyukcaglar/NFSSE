@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.6.1 — Wheels and I-Force sticks, 2026-12-04
+
+- PS3: Logitech steering wheels with force feedback (Driving Force EX,
+  Driving Force Pro, G25, Driving Force GT, G27, G29 in PS3 mode): steering,
+  pedals, paddles, buttons, and the game's effects as forces in a race; the
+  wheels with a full mode are switched into it and back at the end; 5 % dead
+  zone in the middle; `USER` files `wheel_invert`, `wheel_range`,
+  `wheel_compat`, `no_wheel`.
+- Windows: original I-Force sticks through the game's own `IFORCE.DLL` and the
+  32-bit helper `NFSSE-iforce32.exe`; `iforce_port`, `iforce_invert`,
+  `iforce_dll` in `nfsse.ini`; no DirectInput forces while the driver has the
+  stick; a stuck driver is reported and its stick's input left out.
+- Windows: a joystick accelerates and brakes with its forward / back axis
+  whatever other axes it has; one axis named for both pedals is a lever.
+- Windows and PS3 files; macOS and PS Vita stay at 1.6.0 (attached unchanged).
+
 ## 1.6.0 — PlayStation extras, 2026-12-02
 
 - All platforms: the PlayStation version's extras (#13). "Open all tracks,
