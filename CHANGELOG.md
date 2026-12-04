@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.6.2 — I-Force sticks without a helper, 2026-12-05
+
+- Windows: the original I-Force sticks are driven by `NFSSE.exe` itself over
+  the serial port, with the same protocol as the game's `IFORCE.DLL` (checked
+  byte for byte against it); the 32-bit helper `NFSSE-iforce32.exe` is gone,
+  and with it the virus scanner warnings about it. `IFORCE.DLL` next to the
+  program or in the game folder, or `iforce_port` in `nfsse.ini`, still starts
+  the search; the DLL is not loaded.
+- Windows: a stick or adapter that stops taking data no longer freezes the
+  game: forces it has no room for are left out, and after 2 s the log says so.
+- Windows files only; PS3 stays at 1.6.1, macOS and PS Vita at 1.6.0 (attached
+  unchanged). The v1.6.1 release was taken down; its PS3 file is in v1.6.2.
+
 ## 1.6.1 — Wheels and I-Force sticks, 2026-12-04
 
 - PS3: Logitech steering wheels with force feedback (Driving Force EX,

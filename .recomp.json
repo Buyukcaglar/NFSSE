@@ -57,5 +57,5 @@
     "force-feedback",
     "static-recompilation"
   ],
-  "notes": "v1.6.1 is the latest release (Windows and PS3; macOS and PS Vita at v1.6.0): Logitech steering wheels with force feedback on the PS3, the original I-Force sticks on Windows. Since v1.6.0 the PlayStation version's extras: open all tracks, modes and cars, Lunar Springs, Arcade Mode. Network play between all ports on a local network, Enhanced 3D at the display's resolution, widescreen race, longer draw distance, km/h, controllers with analog steering and force feedback. The sha1 is of the English NFS_WIN.EXE that the releases name."
+  "notes": "v1.6.2 is the latest release (Windows; PS3 at v1.6.1, macOS and PS Vita at v1.6.0): the original I-Force sticks on Windows driven by the program itself, Logitech steering wheels with force feedback on the PS3 (v1.6.1). Since v1.6.0 the PlayStation version's extras: open all tracks, modes and cars, Lunar Springs, Arcade Mode. Network play between all ports on a local network, Enhanced 3D at the display's resolution, widescreen race, longer draw distance, km/h, controllers with analog steering and force feedback. The sha1 is of the English NFS_WIN.EXE that the releases name."
 }

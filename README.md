@@ -9,12 +9,16 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.6.1**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.1),
-  [notes](docs/RELEASE_NOTES_v1.6.1.md)): **Logitech steering wheels with
-  force feedback on the PS3** (Driving Force EX to G29), and on Windows the
-  **original I-Force sticks** through the game's own driver; joysticks
-  accelerate and brake with forward / back. Windows and PS3 files; macOS and
-  PS Vita stay at v1.6.0.
+- **v1.6.2**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.2),
+  [notes](docs/RELEASE_NOTES_v1.6.2.md)): on Windows the **original I-Force
+  sticks are driven by the program itself**, without the 32-bit helper of
+  v1.6.1 (which some virus scanners flagged), and a stick's adapter that stops
+  taking data no longer freezes the game. Windows files; PS3 stays at v1.6.1,
+  macOS and PS Vita at v1.6.0 (all attached to the v1.6.2 release).
+- **v1.6.1** ([notes](docs/RELEASE_NOTES_v1.6.1.md); its files are now in the
+  v1.6.2 release): **Logitech steering wheels with force feedback on the PS3**
+  (Driving Force EX to G29), and on Windows the **original I-Force sticks**;
+  joysticks accelerate and brake with forward / back.
 - **v1.6.0** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.0),
   [notes](docs/RELEASE_NOTES_v1.6.0.md)): **PlayStation extras** - open all
   tracks, modes and cars; **Lunar Springs**, Rusty Springs on the Moon;
