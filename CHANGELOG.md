@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.6.3 — Network frame rate, tournament saves, gauge needles, 2026-12-05
+
+- Windows: in a network race the joined players see as many frames a second
+  as the host (#19). The host sends the players' inputs two steps at a time,
+  and a joined machine ran both steps and then drew one picture: half the
+  host's frame rate. Now it draws after every step and spaces the steps a step
+  apart: 33 frames a second, 60 with Enhanced 3D. The race itself is the same
+  on every machine, and it plays with every version since 1.5.0.
+- Windows: saved tournaments are listed again under Load (#20). The game
+  looks for its saves after changing into the save folder, and the program
+  ignored that change.
+- Windows: the cockpit's speed and rev needles are drawn solid and equally
+  thick at every angle (#22); the game's own drawing left a thin dotted line
+  at most angles.
+- Windows files only; PS3 stays at 1.6.1, macOS and PS Vita at 1.6.0 (attached
+  unchanged).
+
 ## 1.6.2 — I-Force sticks without a helper, 2026-12-05
 
 - Windows: the original I-Force sticks are driven by `NFSSE.exe` itself over
