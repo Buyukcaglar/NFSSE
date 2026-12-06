@@ -9,7 +9,14 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.6.3**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.3),
+- **v1.6.4**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
+  [notes](docs/RELEASE_NOTES_v1.6.4.md)): on Windows with Enhanced 3D, **cars no
+  longer jump or slide sideways in the chase view** on corners and after hits
+  ([#16](https://github.com/Buyukcaglar/NFSSE/issues/16)), and **the guide lines
+  along the road are straight** (Burnt Sienna's tunnel). Windows files; PS3
+  stays at v1.6.1, macOS and PS Vita at v1.6.0 (all attached to the v1.6.4
+  release).
+- **v1.6.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.3),
   [notes](docs/RELEASE_NOTES_v1.6.3.md)): on Windows, **network races at the
   host's frame rate for the joined players**
   ([#19](https://github.com/Buyukcaglar/NFSSE/issues/19)), **saved tournaments

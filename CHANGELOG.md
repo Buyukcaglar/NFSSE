@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.6.4 — Steady cars in Enhanced 3D, straight road lines, 2026-12-06
+
+- Windows, Enhanced 3D: cars no longer jump or slide sideways in the chase
+  view (#16). The extra pictures between the game's own left a car's
+  coordinate where it was when its value looked like an address in the game
+  program (whole corners, every other picture), held suddenly changed values
+  for over a second after a hit, and moved values the game changes only every
+  few steps a whole step too far. Extra pictures with the player's car over
+  5 pixels off: 2 % before, under 0.25 % now.
+- Windows, Enhanced 3D: the guide lines along the road (Burnt Sienna's tunnel)
+  are straight; each road piece's perspective comes from its corners' depth.
+- Windows files only; PS3 stays at 1.6.1, macOS and PS Vita at 1.6.0 (attached
+  unchanged).
+
 ## 1.6.3 — Network frame rate, tournament saves, gauge needles, 2026-12-05
 
 - Windows: in a network race the joined players see as many frames a second
