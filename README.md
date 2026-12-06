@@ -10,12 +10,12 @@ network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
 - **v1.6.4**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
-  [notes](docs/RELEASE_NOTES_v1.6.4.md)): on Windows with Enhanced 3D, **cars no
+  [notes](docs/RELEASE_NOTES_v1.6.4.md)): with Enhanced 3D, **cars no
   longer jump or slide sideways in the chase view** on corners and after hits
   ([#16](https://github.com/Buyukcaglar/NFSSE/issues/16)), and **the guide lines
-  along the road are straight** (Burnt Sienna's tunnel). Windows and macOS
-  files (macOS also with v1.6.3's fixes; added later that day); PS3 stays at
-  v1.6.1, PS Vita at v1.6.0 (all attached to the v1.6.4 release).
+  along the road are straight** (Burnt Sienna's tunnel). Windows, macOS, PS3
+  and PS Vita files (macOS, PS3 and PS Vita also with v1.6.3's fixes; added
+  later that day).
 - **v1.6.3** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.3),
   [notes](docs/RELEASE_NOTES_v1.6.3.md)): on Windows, **network races at the
   host's frame rate for the joined players**
