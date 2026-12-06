@@ -11,8 +11,9 @@
   5 pixels off: 2 % before, under 0.25 % now.
 - Windows, Enhanced 3D: the guide lines along the road (Burnt Sienna's tunnel)
   are straight; each road piece's perspective comes from its corners' depth.
-- Windows files only; PS3 stays at 1.6.1, macOS and PS Vita at 1.6.0 (attached
-  unchanged).
+- Windows files; PS3 stays at 1.6.1, PS Vita at 1.6.0 (attached unchanged).
+  The macOS 1.6.4 file added later that day, with these fixes and 1.6.3's
+  network frame rate (#19), tournament saves (#20) and gauge needles (#22).
 
 ## 1.6.3 — Network frame rate, tournament saves, gauge needles, 2026-12-05
 
