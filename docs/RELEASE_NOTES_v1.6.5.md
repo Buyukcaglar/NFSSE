@@ -1,8 +1,8 @@
 # NFSSE v1.6.5 — DUALSHOCK 3 vibration, stronger rumble
 
 v1.6.5 updates the native port of The Need for Speed: Special Edition for
-**Windows, PS3 and PS Vita**. macOS stays at
-[v1.6.4](RELEASE_NOTES_v1.6.4.md); its file is attached here unchanged.
+**Windows, PS3 and PS Vita**. The macOS file carries the new version number
+and is otherwise [v1.6.4](RELEASE_NOTES_v1.6.4.md).
 Network play works between v1.5.0 and later.
 
 **Updated 2026-12-07:** the PS3 file was replaced
@@ -17,6 +17,15 @@ stronger rumble for hits (below). Same version number.
 `491810786f2c6ca7bc796341250c7139336eb44ebdedf499232e82695a5bbb2d`) with the
 stronger rumble for hits. They replace the Windows and PS Vita v1.6.4 files;
 `README-PSVita.txt` and `SHA256SUMS.txt` were replaced to match.
+
+**Updated 2026-12-07 (late evening):** the macOS 1.6.5 file was added
+(`NFSSE-v1.6.5-macOS-universal.zip`, 5,959,307 bytes, SHA-256
+`daffd12f3ea9779c04a2c77d96eb767897eacea678ac953efe97594def7f96d7`): one
+universal application for Apple silicon and Intel Macs (macOS 11 or later),
+signed and notarized by Apple. Only its version number is new: the Mac
+application has no controller vibration or force feedback yet, so nothing
+below changes how it plays. It replaces the v1.6.4 macOS file;
+`SHA256SUMS.txt` was replaced to match, the other files are unchanged.
 
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
@@ -53,7 +62,9 @@ The game itself is unchanged.
   package over the old one; settings and saves stay.
 - `NFSSE-v1.6.5-PSVita-nodata.vpk` and `README-PSVita.txt`: install with
   VitaShell over the old one; settings and saves stay.
-- Unchanged from v1.6.4: `NFSSE-v1.6.4-macOS-universal.zip`.
+- `NFSSE-v1.6.5-macOS-universal.zip`: `NFSSE.app`, `README.txt`,
+  `LICENSE.txt`, `recomplauncher.json`. Replace the old `NFSSE.app`; settings
+  and saves stay (in `~/Library/Application Support/NFSSE`).
 - `SHA256SUMS.txt`: checksums of all files.
 
 By Onur BUYUKCAGLAR, with Anthropic Claude AI assistance.

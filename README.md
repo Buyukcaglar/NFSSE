@@ -13,8 +13,8 @@ The downloads contain no game data: you need your own copy of the game.
   [notes](docs/RELEASE_NOTES_v1.6.5.md)): on the PS3, **the DUALSHOCK 3
   vibrates** ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)); on
   Windows, PS3 and PS Vita, **hits shake a rumble controller harder and
-  longer**. Windows, PS3 and PS Vita files; macOS stays at v1.6.4 (attached to
-  the v1.6.5 release).
+  longer**. Windows, PS3 and PS Vita files; the macOS v1.6.5 file differs from
+  v1.6.4 in its version number only (no controller vibration on the Mac yet).
 - **v1.6.4** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
   [notes](docs/RELEASE_NOTES_v1.6.4.md)): with Enhanced 3D, **cars no
   longer jump or slide sideways in the chase view** on corners and after hits
