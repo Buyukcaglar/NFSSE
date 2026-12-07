@@ -1,8 +1,7 @@
 # NFSSE v1.6.5 — DUALSHOCK 3 vibration, stronger rumble
 
 v1.6.5 updates the native port of The Need for Speed: Special Edition for
-**Windows, PS3 and PS Vita**. The macOS file carries the new version number
-and is otherwise [v1.6.4](RELEASE_NOTES_v1.6.4.md).
+**Windows, macOS, PS3 and PS Vita**.
 Network play works between v1.5.0 and later.
 
 **Updated 2026-12-07:** the PS3 file was replaced
@@ -20,12 +19,16 @@ stronger rumble for hits. They replace the Windows and PS Vita v1.6.4 files;
 
 **Updated 2026-12-07 (late evening):** the macOS 1.6.5 file was added
 (`NFSSE-v1.6.5-macOS-universal.zip`, 5,959,307 bytes, SHA-256
-`daffd12f3ea9779c04a2c77d96eb767897eacea678ac953efe97594def7f96d7`): one
+`daffd12f3ea9779c04a2c77d96eb767897eacea678ac953efe97594def7f96d7`), new in
+its version number only. It replaced the v1.6.4 macOS file.
+
+**Updated 2026-12-07 (night):** the macOS file was replaced
+(`NFSSE-v1.6.5-macOS-universal.zip`, 5,971,514 bytes, SHA-256
+`a4219ccbd3dda3da6bf53030d9b26b6e98eb1ef8dfd79a6a79a5a2968fa0a60c`) with
+controller vibration, new on the Mac (below). Same version number; one
 universal application for Apple silicon and Intel Macs (macOS 11 or later),
-signed and notarized by Apple. Only its version number is new: the Mac
-application has no controller vibration or force feedback yet, so nothing
-below changes how it plays. It replaces the v1.6.4 macOS file;
-`SHA256SUMS.txt` was replaced to match, the other files are unchanged.
+signed and notarized by Apple. `SHA256SUMS.txt` was replaced to match, the
+other files are unchanged.
 
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
@@ -42,6 +45,15 @@ below changes how it plays. It replaces the v1.6.4 macOS file;
   surfaces and a tumbling car shake the pad again. An empty file
   `USER/no_rumble` still switches it off. The log now names the pad's
   capabilities and any refusal by the system.
+
+- **macOS: controllers vibrate.** The Mac application had no vibration. It
+  now plays the game's force feedback effects on the two motors of a
+  controller that has them (Xbox, DUALSHOCK 4, DualSense): collisions, walls,
+  landings, rough surfaces and a tumbling car, with the stronger hits
+  described next. "Controller Vibration" in the Game menu switches it off and
+  on; in `nfsse.ini`, `force_feedback` and `ff_strength` (percent) as on
+  Windows. It stops while the game is paused. The log says for each
+  controller whether it vibrates. Tried on a DUALSHOCK 4.
 
 - **Windows, PS3, PS Vita: hits shake a rumble controller harder and longer**
   (Windows: XInput controllers; PS Vita: a DUALSHOCK on a PlayStation TV). The game's

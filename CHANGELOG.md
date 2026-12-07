@@ -12,8 +12,10 @@
   knock of the small motor; lighter bumps are stronger too.
 - Windows (XInput controllers) and PS Vita (a DUALSHOCK on a PlayStation TV):
   the same stronger rumble for hits, added that evening as 1.6.5.
-- macOS: 1.6.5 added late that evening, in version number only. The Mac
-  application has no controller vibration yet, so it plays as 1.6.4 does.
+- macOS: controller vibration, new on the Mac (Xbox, DualShock 4, DualSense;
+  Game menu "Controller Vibration"), with the same stronger rumble for hits.
+  The macOS 1.6.5 file added late that evening had the version number only;
+  it was replaced that night, same version.
 
 ## 1.6.4 — Steady cars in Enhanced 3D, straight road lines, 2026-12-06
 
