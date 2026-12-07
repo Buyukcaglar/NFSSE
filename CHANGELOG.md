@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.6.5 — DUALSHOCK 3 vibration on the PS3, 2026-12-07
+## 1.6.5 — DUALSHOCK 3 vibration, stronger rumble, 2026-12-07
 
 - PS3: the DUALSHOCK 3 vibrates with the game's force feedback effects again
   (#23). The pad's "has vibration motors" flag was read from the wrong bit
@@ -10,7 +10,9 @@
   day, same version): the game's short jolts (a car hit lasts 0.1 s) now run
   the large motor at full strength for at least 0.2 s and fade out, with a
   knock of the small motor; lighter bumps are stronger too.
-- PS3 file only; Windows, macOS and PS Vita stay at 1.6.4.
+- Windows (XInput controllers) and PS Vita (a DUALSHOCK on a PlayStation TV):
+  the same stronger rumble for hits, added that evening as 1.6.5.
+- macOS stays at 1.6.4.
 
 ## 1.6.4 — Steady cars in Enhanced 3D, straight road lines, 2026-12-06
 

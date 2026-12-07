@@ -1,15 +1,22 @@
-# NFSSE v1.6.5 — DUALSHOCK 3 vibration on the PS3
+# NFSSE v1.6.5 — DUALSHOCK 3 vibration, stronger rumble
 
-v1.6.5 updates the native port of The Need for Speed: Special Edition for the
-**PS3**. Windows, macOS and PS Vita stay at
-[v1.6.4](RELEASE_NOTES_v1.6.4.md); their files are attached here unchanged.
+v1.6.5 updates the native port of The Need for Speed: Special Edition for
+**Windows, PS3 and PS Vita**. macOS stays at
+[v1.6.4](RELEASE_NOTES_v1.6.4.md); its file is attached here unchanged.
 Network play works between v1.5.0 and later.
 
 **Updated 2026-12-07:** the PS3 file was replaced
 (`NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg`, 3,131,152 bytes, SHA-256
 `f06b5693833631bcf31e3eca2829ffddecc4ace3b4d1719af46a1c12f13a417e`) with
-stronger rumble for hits (below). Same version number; `README-PS3.txt` and
-`SHA256SUMS.txt` were replaced to match, the other files are unchanged.
+stronger rumble for hits (below). Same version number.
+
+**Updated 2026-12-07 (evening):** Windows and PS Vita 1.6.5 were added
+(`NFSSE-v1.6.5-Windows-x64.zip`, 3,097,845 bytes, SHA-256
+`e95a3b24bb6f5ff2be3b57acd80c8b48deaab896d067fa38601dcd22d9ecb34b`;
+`NFSSE-v1.6.5-PSVita-nodata.vpk`, 3,935,278 bytes, SHA-256
+`491810786f2c6ca7bc796341250c7139336eb44ebdedf499232e82695a5bbb2d`) with the
+stronger rumble for hits. They replace the Windows and PS Vita v1.6.4 files;
+`README-PSVita.txt` and `SHA256SUMS.txt` were replaced to match.
 
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
@@ -27,22 +34,26 @@ stronger rumble for hits (below). Same version number; `README-PS3.txt` and
   `USER/no_rumble` still switches it off. The log now names the pad's
   capabilities and any refusal by the system.
 
-- **PS3: hits shake the pad harder and longer** (updated file). The game's
+- **Windows, PS3, PS Vita: hits shake a rumble controller harder and longer**
+  (Windows: XInput controllers; PS Vita: a DUALSHOCK on a PlayStation TV). The game's
   jolts were made for a force feedback joystick, which pushes at once: a car
   hit lasts a tenth of a second. A rumble motor needs about that long just to
   spin up, so hits felt faint. A hit now runs the large motor at full strength
   for at least 0.2 s, then fades out over up to 0.3 s more, with a short knock
-  of the small motor; lighter bumps are stronger too.
+  of the small motor; lighter bumps are stronger too. Wheels and force
+  feedback joysticks are unchanged.
 
 The game itself is unchanged.
 
 ## Files
 
+- `NFSSE-v1.6.5-Windows-x64.zip`: `NFSSE.exe`, `README.txt`, `LICENSE.txt`,
+  `recomplauncher.json`. Replace the old `NFSSE.exe`; settings and saves stay.
 - `NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg` and `README-PS3.txt`: install the
   package over the old one; settings and saves stay.
-- Unchanged from v1.6.4: `NFSSE-v1.6.4-Windows-x64.zip`,
-  `NFSSE-v1.6.4-macOS-universal.zip`, `NFSSE-v1.6.4-PSVita-nodata.vpk` and
-  `README-PSVita.txt`.
+- `NFSSE-v1.6.5-PSVita-nodata.vpk` and `README-PSVita.txt`: install with
+  VitaShell over the old one; settings and saves stay.
+- Unchanged from v1.6.4: `NFSSE-v1.6.4-macOS-universal.zip`.
 - `SHA256SUMS.txt`: checksums of all files.
 
 By Onur BUYUKCAGLAR, with Anthropic Claude AI assistance.
