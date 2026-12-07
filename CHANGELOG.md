@@ -6,6 +6,10 @@
   (#23). The pad's "has vibration motors" flag was read from the wrong bit
   since 1.2, so no pad was taken to have motors and none was started. The log
   now names the pad's capabilities and any refusal.
+- PS3: hits shake the pad harder and longer (the file was replaced the same
+  day, same version): the game's short jolts (a car hit lasts 0.1 s) now run
+  the large motor at full strength for at least 0.2 s and fade out, with a
+  knock of the small motor; lighter bumps are stronger too.
 - PS3 file only; Windows, macOS and PS Vita stay at 1.6.4.
 
 ## 1.6.4 — Steady cars in Enhanced 3D, straight road lines, 2026-12-06

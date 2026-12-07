@@ -5,6 +5,12 @@ v1.6.5 updates the native port of The Need for Speed: Special Edition for the
 [v1.6.4](RELEASE_NOTES_v1.6.4.md); their files are attached here unchanged.
 Network play works between v1.5.0 and later.
 
+**Updated 2026-12-07:** the PS3 file was replaced
+(`NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg`, 3,131,152 bytes, SHA-256
+`f06b5693833631bcf31e3eca2829ffddecc4ace3b4d1719af46a1c12f13a417e`) with
+stronger rumble for hits (below). Same version number; `README-PS3.txt` and
+`SHA256SUMS.txt` were replaced to match, the other files are unchanged.
+
 **The downloads contain no game data. You need your own copy of the game**
 (the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
 `FRONTEND`, `GAMEDATA` and `SIMDATA` folders. The English files are used.
@@ -20,6 +26,13 @@ Network play works between v1.5.0 and later.
   surfaces and a tumbling car shake the pad again. An empty file
   `USER/no_rumble` still switches it off. The log now names the pad's
   capabilities and any refusal by the system.
+
+- **PS3: hits shake the pad harder and longer** (updated file). The game's
+  jolts were made for a force feedback joystick, which pushes at once: a car
+  hit lasts a tenth of a second. A rumble motor needs about that long just to
+  spin up, so hits felt faint. A hit now runs the large motor at full strength
+  for at least 0.2 s, then fades out over up to 0.3 s more, with a short knock
+  of the small motor; lighter bumps are stronger too.
 
 The game itself is unchanged.
 

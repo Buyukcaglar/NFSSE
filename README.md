@@ -11,8 +11,8 @@ The downloads contain no game data: you need your own copy of the game.
 
 - **v1.6.5**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.5),
   [notes](docs/RELEASE_NOTES_v1.6.5.md)): on the PS3, **the DUALSHOCK 3
-  vibrates** ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)); the pad's
-  motors were never started. PS3 file; Windows, macOS and PS Vita stay at
+  vibrates** ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)), harder
+  and longer on hits; the pad's motors were never started. PS3 file; Windows, macOS and PS Vita stay at
   v1.6.4 (all attached to the v1.6.5 release).
 - **v1.6.4** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
   [notes](docs/RELEASE_NOTES_v1.6.4.md)): with Enhanced 3D, **cars no
