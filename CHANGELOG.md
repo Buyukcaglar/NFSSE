@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.5 — DUALSHOCK 3 vibration on the PS3, 2026-12-07
+
+- PS3: the DUALSHOCK 3 vibrates with the game's force feedback effects again
+  (#23). The pad's "has vibration motors" flag was read from the wrong bit
+  since 1.2, so no pad was taken to have motors and none was started. The log
+  now names the pad's capabilities and any refusal.
+- PS3 file only; Windows, macOS and PS Vita stay at 1.6.4.
+
 ## 1.6.4 — Steady cars in Enhanced 3D, straight road lines, 2026-12-06
 
 - Windows, Enhanced 3D: cars no longer jump or slide sideways in the chase

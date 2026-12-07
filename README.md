@@ -9,7 +9,12 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.6.4**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
+- **v1.6.5**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.5),
+  [notes](docs/RELEASE_NOTES_v1.6.5.md)): on the PS3, **the DUALSHOCK 3
+  vibrates** ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)); the pad's
+  motors were never started. PS3 file; Windows, macOS and PS Vita stay at
+  v1.6.4 (all attached to the v1.6.5 release).
+- **v1.6.4** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.4),
   [notes](docs/RELEASE_NOTES_v1.6.4.md)): with Enhanced 3D, **cars no
   longer jump or slide sideways in the chase view** on corners and after hits
   ([#16](https://github.com/Buyukcaglar/NFSSE/issues/16)), and **the guide lines

@@ -1,0 +1,35 @@
+# NFSSE v1.6.5 — DUALSHOCK 3 vibration on the PS3
+
+v1.6.5 updates the native port of The Need for Speed: Special Edition for the
+**PS3**. Windows, macOS and PS Vita stay at
+[v1.6.4](RELEASE_NOTES_v1.6.4.md); their files are attached here unchanged.
+Network play works between v1.5.0 and later.
+
+**The downloads contain no game data. You need your own copy of the game**
+(the CD, or a full copy of it): `NFS_WIN.EXE` (1,069,056 bytes) with the
+`FRONTEND`, `GAMEDATA` and `SIMDATA` folders. The English files are used.
+
+## Fixed
+
+- **PS3: the DUALSHOCK 3 vibrates**
+  ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)). The program asks
+  the system whether a pad has vibration motors, and since v1.2 it read the
+  answer from the wrong bit: every pad counted as one without motors (the log
+  said `pad: port 0 has no vibration motors`) and the motors were never
+  started. It now reads the right bit, so collisions, walls, landings, rough
+  surfaces and a tumbling car shake the pad again. An empty file
+  `USER/no_rumble` still switches it off. The log now names the pad's
+  capabilities and any refusal by the system.
+
+The game itself is unchanged.
+
+## Files
+
+- `NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg` and `README-PS3.txt`: install the
+  package over the old one; settings and saves stay.
+- Unchanged from v1.6.4: `NFSSE-v1.6.4-Windows-x64.zip`,
+  `NFSSE-v1.6.4-macOS-universal.zip`, `NFSSE-v1.6.4-PSVita-nodata.vpk` and
+  `README-PSVita.txt`.
+- `SHA256SUMS.txt`: checksums of all files.
+
+By Onur BUYUKCAGLAR, with Anthropic Claude AI assistance.
