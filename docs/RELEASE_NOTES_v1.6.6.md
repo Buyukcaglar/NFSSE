@@ -31,10 +31,6 @@ Network play works between v1.5.0 and later.
 In `nfsse.ini` on Windows: `hide_gauges` and `loud_music` (0 or 1); both are
 also in RecompLauncher's settings.
 
-The options were tested on Windows. The PS3 and PS Vita files are built from
-the same game code, but the new button combinations have not been confirmed on
-a console yet. Please open an issue if one doesn't work.
-
 ## Files
 
 - `NFSSE-v1.6.6-Windows-x64.zip`: `NFSSE.exe`, `README.txt`, `LICENSE.txt`,
