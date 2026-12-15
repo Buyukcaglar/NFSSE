@@ -253,6 +253,52 @@
         "arcade_mode": "0"
       },
       "group": "Game"
+    },
+    {
+      "id": "hide_gauges",
+      "label": "Hide rev counter and map",
+      "help": "In the bumper and chase views. The cockpit view stays as it is. (Windows 1.6.6 or later)",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "hide_gauges": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "hide_gauges": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "hide_gauges": "0"
+      },
+      "group": "Game"
+    },
+    {
+      "id": "loud_music",
+      "label": "Louder race music",
+      "help": "Lowers the effects during a race, so the music is easier to hear. (Windows 1.6.6 or later)",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "loud_music": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "loud_music": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "loud_music": "0"
+      },
+      "group": "Game"
     }
   ],
   "actions": [

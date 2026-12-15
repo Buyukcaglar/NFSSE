@@ -9,7 +9,13 @@ a longer draw distance, controllers with analog steering, force feedback, and
 network races between all of them on a local network.
 The downloads contain no game data: you need your own copy of the game.
 
-- **v1.6.5**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.5),
+- **v1.6.6**, the latest ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.6),
+  [notes](docs/RELEASE_NOTES_v1.6.6.md)): two options, off at first: **hide the
+  rev counter and map** in the bumper and chase views
+  ([#25](https://github.com/Buyukcaglar/NFSSE/issues/25)) and **louder race
+  music** ([#26](https://github.com/Buyukcaglar/NFSSE/issues/26)). Windows, PS3
+  and PS Vita files; macOS stays at v1.6.5 (attached to the v1.6.6 release).
+- **v1.6.5** ([release](https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.5),
   [notes](docs/RELEASE_NOTES_v1.6.5.md)): on the PS3, **the DUALSHOCK 3
   vibrates** ([#23](https://github.com/Buyukcaglar/NFSSE/issues/23)); on
   Windows, PS3 and PS Vita, **hits shake a rumble controller harder and
@@ -124,6 +130,10 @@ Since v1.6.0, the PlayStation extras: on the PS3 hold L1 + R1 and press
 Square (open all tracks, modes and cars) or Circle (Arcade Mode); on the PS
 Vita, Select + Square or Select + Circle.
 
+Since v1.6.6, on the PS3 hold L1 + R1 and press D-pad down (hide the rev
+counter and map) or D-pad up (louder race music); on the PS Vita, Select +
+D-pad down or Select + D-pad up.
+
 Windows and macOS keys, controllers and wheels are in the README file of
 each download.
 
@@ -150,7 +160,7 @@ Neither launcher contains or downloads the game: both use your own copy.
   it, the one that holds `NFS_WIN.EXE`, `FRONTEND` and `SIMDATA`. The launcher
   starts `NFSSE.exe "<folder>"`. Enhanced 3D, widescreen race, full screen, CRT
   scanlines, km/h and the left stick's widescreen hold (Windows; macOS from v1.5.0), open all tracks, modes and cars
-  and Arcade Mode (Windows from v1.6.0) are settings on the game's page there; saves, settings
+  and Arcade Mode (Windows from v1.6.0), hidden rev counter and map and louder race music (Windows from v1.6.6) are settings on the game's page there; saves, settings
   and the log are in `USER\` beside the program. On the Mac the launcher
   starts `NFSSE.app` with the folder; saves, settings and the log are in
   `~/Library/Application Support/NFSSE`.

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.6 — Hide the rev counter and map, louder race music, 2026-12-15
+
+- Windows, PS3, PS Vita: an option hides the rev counter and the map in the
+  bumper and chase views (#25). One switch for both, off at first, also during
+  a race. The bar at the top and the cockpit view stay as they are.
+- Windows, PS3, PS Vita: an option "Louder race music" (#26) lowers the
+  effects to two fifths during a race, so the music is easier to hear. Off at
+  first.
+- macOS stays at 1.6.5.
+
 ## 1.6.5 — DUALSHOCK 3 vibration, stronger rumble, 2026-12-07
 
 - PS3: the DUALSHOCK 3 vibrates with the game's force feedback effects again
